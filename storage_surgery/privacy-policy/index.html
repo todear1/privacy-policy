@@ -1,521 +1,77 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy – Storage Surgery</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --bg:         #0d1117;
-      --surface:    #161b22;
-      --border:     #21262d;
-      --accent:     #3fb950;
-      --accent-dim: rgba(63,185,80,0.12);
-      --text:       #c9d1d9;
-      --muted:      #8b949e;
-      --white:      #f0f6fc;
-      --font-display: 'Space Grotesk', sans-serif;
-      --font-body:    'Inter', sans-serif;
-      --radius:     10px;
-      --max-w:      760px;
-    }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: var(--font-body);
-      font-size: 15px;
-      line-height: 1.75;
-      min-height: 100vh;
-    }
-
-    /* ── HEADER ── */
-    header {
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      padding: 28px 24px 24px;
-    }
-    .header-inner {
-      max-width: var(--max-w);
-      margin: 0 auto;
-    }
-    .app-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      background: var(--accent-dim);
-      border: 1px solid rgba(63,185,80,0.3);
-      border-radius: 999px;
-      padding: 5px 14px 5px 8px;
-      margin-bottom: 18px;
-    }
-    .app-badge .icon {
-      width: 28px;
-      height: 28px;
-      background: var(--accent);
-      border-radius: 7px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .app-badge .icon svg { display: block; }
-    .app-badge span {
-      font-family: var(--font-display);
-      font-size: 13px;
-      font-weight: 500;
-      color: var(--accent);
-      letter-spacing: 0.02em;
-    }
-    header h1 {
-      font-family: var(--font-display);
-      font-size: clamp(22px, 5vw, 32px);
-      font-weight: 700;
-      color: var(--white);
-      line-height: 1.2;
-      margin-bottom: 8px;
-    }
-    .meta {
-      font-size: 13px;
-      color: var(--muted);
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px 20px;
-    }
-    .meta span::before {
-      content: '•';
-      margin-right: 6px;
-      color: var(--accent);
-    }
-
-    /* ── LAYOUT ── */
-    main {
-      max-width: var(--max-w);
-      margin: 0 auto;
-      padding: 40px 24px 80px;
-    }
-
-    /* ── INTRO CARD ── */
-    .intro-card {
-      background: var(--accent-dim);
-      border: 1px solid rgba(63,185,80,0.25);
-      border-radius: var(--radius);
-      padding: 18px 20px;
-      margin-bottom: 40px;
-      font-size: 14px;
-      color: var(--text);
-      display: flex;
-      gap: 12px;
-      align-items: flex-start;
-    }
-    .intro-card .pill {
-      flex-shrink: 0;
-      background: var(--accent);
-      color: #0d1117;
-      font-family: var(--font-display);
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      border-radius: 4px;
-      padding: 2px 8px;
-      margin-top: 2px;
-    }
-
-    /* ── SECTIONS ── */
-    .section {
-      margin-bottom: 40px;
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-    }
-    .section-header {
-      background: var(--surface);
-      padding: 16px 22px;
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      border-bottom: 1px solid var(--border);
-    }
-    .section-num {
-      font-family: var(--font-display);
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--accent);
-      letter-spacing: 0.1em;
-      opacity: 0.8;
-      min-width: 28px;
-    }
-    .section-header h2 {
-      font-family: var(--font-display);
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--white);
-      letter-spacing: 0.01em;
-      text-transform: uppercase;
-    }
-    .section-body {
-      padding: 22px;
-      display: flex;
-      flex-direction: column;
-      gap: 18px;
-    }
-
-    /* ── SUB-SECTIONS ── */
-    .sub-section h3 {
-      font-family: var(--font-display);
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--white);
-      margin-bottom: 8px;
-    }
-    p { color: var(--text); }
-
-    /* ── HIGHLIGHT BOX ── */
-    .highlight {
-      background: var(--surface);
-      border-left: 3px solid var(--accent);
-      border-radius: 0 var(--radius) var(--radius) 0;
-      padding: 12px 16px;
-      font-size: 13.5px;
-      color: var(--white);
-    }
-    .highlight strong { color: var(--accent); }
-
-    /* ── PERMISSION LIST ── */
-    .perm-list {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-    .perm-item {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 14px 16px;
-    }
-    .perm-item .perm-name {
-      font-family: var(--font-display);
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--accent);
-      margin-bottom: 5px;
-    }
-    .perm-item p { font-size: 13.5px; color: var(--text); }
-
-    /* ── BULLET LIST ── */
-    ul.dot-list {
-      list-style: none;
-      padding: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-    ul.dot-list li {
-      padding-left: 18px;
-      position: relative;
-      font-size: 14px;
-      color: var(--text);
-    }
-    ul.dot-list li::before {
-      content: '';
-      position: absolute;
-      left: 0;
-      top: 9px;
-      width: 5px;
-      height: 5px;
-      background: var(--accent);
-      border-radius: 50%;
-    }
-
-    /* ── CHIPS ── */
-    .chip-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-    .chip {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      padding: 5px 12px;
-      font-size: 13px;
-      color: var(--text);
-    }
-
-    /* ── CONTACT ── */
-    .contact-box {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 16px 20px;
-    }
-    .contact-icon {
-      width: 38px;
-      height: 38px;
-      background: var(--accent-dim);
-      border: 1px solid rgba(63,185,80,0.25);
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
-    .contact-info { font-size: 14px; }
-    .contact-info strong { display: block; color: var(--white); margin-bottom: 2px; }
-    .contact-info a {
-      color: var(--accent);
-      text-decoration: none;
-      font-size: 13px;
-    }
-    .contact-info a:hover { text-decoration: underline; }
-
-    /* ── FOOTER ── */
-    footer {
-      border-top: 1px solid var(--border);
-      text-align: center;
-      padding: 28px 24px;
-      font-size: 12px;
-      color: var(--muted);
-    }
-    footer strong { color: var(--accent); font-weight: 500; }
-
-    @media (max-width: 480px) {
-      .section-header { padding: 14px 16px; }
-      .section-body { padding: 16px; }
-      .contact-box { flex-direction: column; align-items: flex-start; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Storage Surgery – Privacy Policy</title>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 32px 20px; line-height: 1.6; color: #1d2433; }
+  h1 { font-size: 1.8rem; margin-bottom: 0.2rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  .muted { color: #667089; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+  th, td { border: 1px solid #d8dde8; padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: #f3f5f9; }
+</style>
 </head>
 <body>
+<h1>Storage Surgery – Privacy Policy</h1>
+<p class="muted">Developer: PB Lab · Effective date: 29 November 2026 · App version 1.4.0 and later</p>
 
-<header>
-  <div class="header-inner">
-    <div class="app-badge">
-      <div class="icon">
-        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M3 3h4v4H3zM9 3h4v4H9zM3 9h4v4H3zM9 9h4v4H9z" fill="#0d1117"/>
-          <rect x="6.5" y="6.5" width="3" height="3" rx="1" fill="#0d1117" opacity="0.5"/>
-        </svg>
-      </div>
-      <span>PB Lab · Storage Surgery</span>
-    </div>
-    <h1>Privacy Policy</h1>
-    <div class="meta">
-      <span>Effective Date: June 29, 2026</span>
-      <span>Last Updated: June 29, 2026</span>
-    </div>
-  </div>
-</header>
+<p>Storage Surgery ("the app") helps you see what is using space on your Android device and delete files you choose. This policy explains what the app accesses, what leaves your device, and your choices.</p>
 
-<main>
+<h2>1. Your files stay on your device</h2>
+<p>The app reads the <strong>names, sizes, dates and locations</strong> of files in your device's shared storage to show storage usage and find files you may want to remove. It never reads the contents of your files, and it never uploads, copies or shares your files, file names or folder structure. Scanning, duplicate detection and deletion all happen on your device.</p>
+<p>Similar photos are found by making a tiny, temporary thumbnail of each photo on your device and comparing them. The thumbnails are kept in memory only and are never saved or sent anywhere.</p>
+<p>Duplicate detection compares files on your device by calculating a checksum of their contents. The checksum is computed locally, used only to group identical files, and never stored or sent anywhere.</p>
 
-  <div class="intro-card">
-    <span class="pill">TL;DR</span>
-    <p>Storage Surgery analyzes your device storage <strong>entirely on-device</strong>. Your personal files are never uploaded, collected, or shared. Only anonymous crash reports and usage stats are sent to Firebase to help us improve the app.</p>
-  </div>
+<h2>2. Permissions</h2>
+<table>
+  <tr><th>Permission</th><th>Why it is needed</th></tr>
+  <tr><td>All files access (Android 11+) / Storage (Android 10)</td><td>To measure files and folders across shared storage and to delete the files you select. Nothing is deleted without your confirmation, and system folders are protected.</td></tr>
+  <tr><td>See all installed apps (QUERY_ALL_PACKAGES)</td><td>For the Security check: to find harmful apps and apps with risky access (for example, apps that can read your screen or SMS). The list of apps is checked on your device and is never uploaded.</td></tr>
+  <tr><td>Usage access (optional)</td><td>To show how much space each installed app uses. Only app sizes are read.</td></tr>
+  <tr><td>Internet</td><td>Used only by the Firebase services listed below, by Google Safe Browsing when you check a link, and by Google Play for in-app updates and reviews.</td></tr>
+  <tr><td>Vibrate</td><td>Haptic feedback.</td></tr>
+  <tr><td>Notifications (Android 13+, optional)</td><td>Only if you turn on the weekly storage check in Settings. Asked for at that moment; you can turn it off at any time.</td></tr>
+</table>
 
-  <!-- 1. INFORMATION WE COLLECT -->
-  <div class="section">
-    <div class="section-header">
-      <span class="section-num">01</span>
-      <h2>Information We Collect</h2>
-    </div>
-    <div class="section-body">
-      <div class="sub-section">
-        <h3>A. File Metadata &amp; Storage Information</h3>
-        <p>To provide its core functionality, Storage Surgery analyzes your device's storage locally. The app may access information about files and folders on your device, including:</p>
-        <ul class="dot-list" style="margin-top:10px;">
-          <li>File names, sizes, and paths</li>
-          <li>File types and categories (Images, Videos, Audio, Documents, APKs, Archives, Others)</li>
-          <li>Storage usage statistics</li>
-        </ul>
-        <div class="highlight" style="margin-top:14px;">
-          <strong>Important:</strong> The app does <strong>not</strong> collect, upload, transmit, or store the contents of your files on our servers. All storage analysis is performed entirely on your device. File operations (delete, move, copy) are executed only after you explicitly initiate them.
-        </div>
-      </div>
-      <div class="sub-section">
-        <h3>B. Usage Data &amp; Analytics</h3>
-        <p>We use Google Firebase services to help improve the quality and reliability of Storage Surgery. Anonymous information may be collected, including:</p>
-        <ul class="dot-list" style="margin-top:10px;">
-          <li>Device model and Android version</li>
-          <li>App version</li>
-          <li>Crash reports and diagnostic information (Firebase Crashlytics)</li>
-          <li>Anonymous usage statistics (e.g. most-used features)</li>
-        </ul>
-        <p style="margin-top:10px; font-size:13.5px; color:#8b949e;">This information does not include the contents of your personal files.</p>
-      </div>
-      <div class="sub-section">
-        <h3>C. Device Identifiers</h3>
-        <p>Firebase may generate anonymous identifiers — such as the Firebase Installation ID — for analytics, diagnostics, and notification-related services.</p>
-      </div>
-    </div>
-  </div>
+<h2>3. Security check</h2>
+<p>The Security check runs on your device. It asks <strong>Google Play Protect</strong> (part of Google Play services on your phone) whether any installed app is known to be harmful, reads Android settings to see which apps have powerful access, and inspects installer (.apk) files in your storage without installing or running them. None of this information is sent to us.</p>
+<p>If you use <strong>Check a link</strong>, the app asks Google Safe Browsing whether the link is a known dangerous site. Only a short hash prefix of the link (a fingerprint, not the link itself) is sent to Google, as described in Google's Safe Browsing documentation.</p>
+<p>The Security check uses Google's detection and Android's own settings. It cannot detect every threat, and a warning is a reason to look closer, not proof that an app is harmful.</p>
 
-  <!-- 2. ANDROID PERMISSIONS -->
-  <div class="section">
-    <div class="section-header">
-      <span class="section-num">02</span>
-      <h2>Android Permissions</h2>
-    </div>
-    <div class="section-body">
-      <div class="perm-list">
-        <div class="perm-item">
-          <div class="perm-name">MANAGE_EXTERNAL_STORAGE — All Files Access</div>
-          <p>Essential for the app's primary functionality: scanning device storage, analyzing disk usage, categorizing files, detecting large files and folders, generating storage statistics, providing TreeMap visualizations, and helping you manage storage efficiently.</p>
-          <p style="margin-top:8px; font-size:13px; color:#8b949e;">This permission is never used for advertising or marketing purposes.</p>
-        </div>
-        <div class="perm-item">
-          <div class="perm-name">INTERNET</div>
-          <p>Used only for sending anonymous crash reports and analytics to Firebase, and for checking updates distributed through Google Play.</p>
-        </div>
-      </div>
-    </div>
-  </div>
+<h2>3a. Recycle bin</h2>
+<p>When the recycle bin is turned on, files you delete are moved to a hidden folder inside the app's own storage area on your device and are permanently removed after 7 days, or earlier if you empty the bin. The bin never leaves your device. Uninstalling the app also empties the bin.</p>
 
-  <!-- 3. HOW WE USE YOUR INFORMATION -->
-  <div class="section">
-    <div class="section-header">
-      <span class="section-num">03</span>
-      <h2>How We Use Your Information</h2>
-    </div>
-    <div class="section-body">
-      <ul class="dot-list">
-        <li>Provide storage analysis and file management features</li>
-        <li>Improve app performance and stability</li>
-        <li>Diagnose crashes and fix bugs</li>
-        <li>Improve the overall user experience</li>
-        <li>Send notifications, if you choose to enable them</li>
-      </ul>
-    </div>
-  </div>
+<h2>3b. Weekly storage check and home-screen widget</h2>
+<p>If you turn on the <strong>weekly storage check</strong>, the app scans your storage on your device about once a week and shows a notification if free space is low or a lot of junk has built up. The <strong>home-screen widget</strong> shows your free space and the junk total from your last scan. Both work entirely on your device; nothing about them is sent to us.</p>
 
-  <!-- 4. DATA SHARING -->
-  <div class="section">
-    <div class="section-header">
-      <span class="section-num">04</span>
-      <h2>Data Sharing &amp; Disclosure</h2>
-    </div>
-    <div class="section-body">
-      <div class="highlight">
-        We <strong>do not sell, rent, or trade</strong> your personal information. We only share anonymous diagnostic and analytics data with trusted third-party service providers (such as Google Firebase) to help maintain and improve the application. We never share the contents of your personal files.
-      </div>
-    </div>
-  </div>
+<h2>4. Data collected by third-party services</h2>
+<p>The app uses the following Google services:</p>
+<ul>
+  <li><strong>Firebase Analytics</strong> – collects app usage events (for example, which screens are opened, and whether a clean-up was completed with the number of files and the total size, never which files), device model, Android version, app version, approximate country, and an app-instance identifier. This helps us understand how the app is used and improve it. It does not include your files or file names.</li>
+  <li><strong>Firebase Crashlytics</strong> – if the app crashes, sends a crash report (the technical error, device model, Android version, app version and an installation identifier) so we can fix the problem. Crash reports contain no files, file names or personal content.</li>
+  <li><strong>Firebase Cloud Messaging</strong> – uses a device token so we can send occasional in-app announcements (for example, about new versions).</li>
+  <li><strong>Google Play services</strong> – in-app updates, in-app review prompts, Google Play Protect (harmful-app check) and Google Safe Browsing (link check).</li>
+</ul>
+<p>Data handled by these services is processed by Google under its own terms. See <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p>The app does not show ads, does not sell data, and does not share data with anyone else.</p>
 
-  <!-- 5. THIRD-PARTY SERVICES -->
-  <div class="section">
-    <div class="section-header">
-      <span class="section-num">05</span>
-      <h2>Third-Party Services</h2>
-    </div>
-    <div class="section-body">
-      <p>Storage Surgery may use the following third-party services, each governed by their own privacy policies:</p>
-      <div class="chip-row" style="margin-top:12px;">
-        <span class="chip">Google Firebase Analytics</span>
-        <span class="chip">Firebase Crashlytics</span>
-        <span class="chip">Google Play Services</span>
-      </div>
-    </div>
-  </div>
+<h2>5. Data retention and deletion</h2>
+<p>Settings are stored only on your device and are removed when you uninstall the app. Analytics data is retained by Firebase according to Google's retention settings. To request deletion of analytics data linked to your app-instance identifier, email us at the address below with the subject "Storage Surgery data deletion".</p>
 
-  <!-- 6. DATA SECURITY -->
-  <div class="section">
-    <div class="section-header">
-      <span class="section-num">06</span>
-      <h2>Data Security</h2>
-    </div>
-    <div class="section-body">
-      <p>All file scanning and storage analysis are performed locally on your device. Any analytics or diagnostic information transmitted to our service providers is protected using industry-standard encryption.</p>
-    </div>
-  </div>
+<h2>6. Children</h2>
+<p>The app is not directed at children under 13 and does not knowingly collect personal information from them.</p>
 
-  <!-- 7. DATA RETENTION -->
-  <div class="section">
-    <div class="section-header">
-      <span class="section-num">07</span>
-      <h2>Data Retention</h2>
-    </div>
-    <div class="section-body">
-      <p>Since your personal files are never collected by us, we do not retain them. Anonymous analytics and crash reports collected through Firebase may be retained according to Google's data retention policies.</p>
-    </div>
-  </div>
+<h2>7. Security</h2>
+<p>Data sent to Firebase is encrypted in transit (HTTPS).</p>
 
-  <!-- 8. CHILDREN'S PRIVACY -->
-  <div class="section">
-    <div class="section-header">
-      <span class="section-num">08</span>
-      <h2>Children's Privacy</h2>
-    </div>
-    <div class="section-body">
-      <p>Storage Surgery is intended for a general audience and does not knowingly collect personal information from children under the age of 13. If you believe that a child has provided personal information through the app, please contact us so that appropriate action can be taken.</p>
-    </div>
-  </div>
+<h2>8. Changes to this policy</h2>
+<p>We may update this policy when the app changes. The effective date at the top will show the latest version.</p>
 
-  <!-- 9. YOUR RIGHTS -->
-  <div class="section">
-    <div class="section-header">
-      <span class="section-num">09</span>
-      <h2>Your Rights</h2>
-    </div>
-    <div class="section-body">
-      <p>Because your files remain on your device, you retain complete control over your data. You may:</p>
-      <ul class="dot-list" style="margin-top:10px;">
-        <li>Uninstall the app at any time</li>
-        <li>Disable notifications through your device settings</li>
-        <li>Limit analytics collection where supported by your device or Google settings</li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- 10. POLICY CHANGES -->
-  <div class="section">
-    <div class="section-header">
-      <span class="section-num">10</span>
-      <h2>Changes to This Policy</h2>
-    </div>
-    <div class="section-body">
-      <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page, and the Effective Date and Last Updated date will be revised accordingly.</p>
-    </div>
-  </div>
-
-  <!-- 11. CONTACT -->
-  <div class="section">
-    <div class="section-header">
-      <span class="section-num">11</span>
-      <h2>Contact Us</h2>
-    </div>
-    <div class="section-body">
-      <p>If you have any questions, suggestions, or concerns regarding this Privacy Policy, please reach out:</p>
-      <div class="contact-box" style="margin-top:12px;">
-        <div class="contact-icon">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="#3fb950" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-            <polyline points="22,6 12,13 2,6" stroke="#3fb950" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </div>
-        <div class="contact-info">
-          <strong>PB Lab</strong>
-          <a href="mailto:career4prakash.in@gmail.com">career4prakash.in@gmail.com</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-</main>
-
-<footer>
-  &copy; 2026 <strong>PB Lab</strong> &middot; Storage Surgery &middot; All rights reserved.
-</footer>
-
+<h2>9. Contact</h2>
+<p>PB Lab · <a href="mailto:support@pblab.in">support@pblab.in</a><br>
+134, Lotus Park, Phase-2, Boria Kalan, Raipur, Chhattisgarh 492015, India</p>
 </body>
 </html>
